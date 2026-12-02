@@ -345,3 +345,8 @@ html{scroll-padding-bottom:100px}
 .legal-doc{display:flex;align-items:center;gap:8px;min-height:44px;margin-top:15px;padding:12px;border:1px solid #eadbe4;border-radius:12px;background:#fcf7fa;color:#85638e;text-decoration:none;font-size:12px;font-weight:720}
 .legal-doc .icon:last-child{margin-left:auto}
 .legal-doc .icon{width:17px;height:17px}
+
+/* Image originale directement intégrée : fonctionne même sans URL externe ou fichier assets séparé. */
+.hero.hero-watercolor{position:relative;overflow:hidden}
+.hero-watercolor .ramadan-hero-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 33%;display:block;z-index:0;pointer-events:none}
+.hero-watercolor .hero-lettering{position:absolute;z-index:2}
