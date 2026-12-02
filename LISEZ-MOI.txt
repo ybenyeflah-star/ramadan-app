@@ -1,0 +1,28 @@
+MON RAMADAN — V5.4 (2 décembre 2026)
+
+NOUVEAUTÉS
+- L'objectif personnel "Astaghfirullah avant Fajr" est retiré des listes d'objectifs, y compris au chargement d'une sauvegarde ancienne. Le dhikr reste disponible dans Invocations.
+- Onglet Coran allégé : d'abord un raccourci vers la configuration, puis les pages du jour, la dernière page lue, la pause, les signes de lecture et les liens vers Quran / Quran Pro.
+- La configuration de l'objectif Coran est une page distincte : type d'objectif, page de départ, curseur pour pages/jour, mode de report et planning du mois (29 ou 30 jours selon le réglage).
+- Accueil conservé avec l'aquarelle originale et les proportions de la V3 ; menu inférieur conservé.
+
+INSTALLATION GITHUB PAGES
+1) Sur ton ancienne application, Paramètres > Exporter pour obtenir ta sauvegarde JSON.
+2) Décompresse ce ZIP et remplace à la racine du dépôt les fichiers index.html, app.js, styles.css, sw.js, manifest.webmanifest et le dossier assets/.
+3) Vérifie GitHub Settings > Pages, puis recharge l'application installée. Une ancienne version peut rester en cache quelques instants sur iPhone.
+4) Sur la même URL et dans le même navigateur, les suivis locaux devraient rester accessibles. Au besoin, utilise Paramètres > Importer.
+
+CONFIDENTIALITÉ
+Les suivis sont conservés dans le navigateur, sans synchronisation. GitHub Pages n'est pas privé par défaut. Exporter une sauvegarde JSON régulièrement est recommandé.
+
+NOTE
+Le lien des applications Quran et Quran Pro ouvre des ressources externes. Aucun contenu de cours religieux n'a été ajouté ni modifié dans cette mise à jour.
+
+DROITS D'AUTEUR — V5.4
+- « Plus » contient une nouvelle page « À propos & droits d’auteur ».
+- Le pied de l'onglet Plus affiche une mention © discrète.
+- Les fichiers LICENSE et AVIS-DROITS.txt doivent être conservés à la racine du dépôt.
+- Les contenus de tiers ne sont pas couverts par la mention de droits réservés.
+- Vérifier les droits de l'aquarelle avant publication publique si l'image provient d'un tiers.
+- Le code HTML/JS reste inspectable depuis le navigateur même si le dépôt est privé.
+- Aucune mise à jour des données enregistrées : le stockage local reste inchangé.
